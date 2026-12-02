@@ -1,5 +1,5 @@
-Product designer and front-end engineer. I design and build web, games, apps and animation, usually for universities, museums and public programs.
+Product designer and front-end engineer.
 
-Recent work includes learning modules for UQ, accessible WebGL animation for a campaign with 10M+ users and community health apps for First Nations organisations.
+I design and build websites, apps, games, animation and interactives for universities, museums, public programs, agencies and brands. 🛠️
 
-Open to contract and permanent roles. More at [maker.com.au](https://maker.com.au).
+👋 More at [maker.com.au](https://maker.com.au).
